@@ -1,0 +1,13 @@
+# matlab
+*.asv
+*.m~
+
+# simulink
+slprj/
+*.slxc
+*_ert_rtw/
+*_grt_rtw/
+
+# temporary files
+*.tmp
+*.bak
